@@ -1,0 +1,1 @@
+A quick project showing international orders of coffee beans using pivot tables and dynamic visualizations.
